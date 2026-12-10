@@ -1,0 +1,200 @@
+[
+  {
+    "file": "基础部分截图/01_账号主页/01_抖音主页.png",
+    "source": "/Users/zhaowenyu/流量操盘手/sites/dashu-content-plan-20261209/dist/assets/douyin-profile.png",
+    "kind": "已提供的平台主页原始截图；账号现状不等于本人涨粉",
+    "sha256": "7fc640a626ca7b7fa5c08dd4c00d316ce76774e09114fb16b5d02a2d0bd561ec"
+  },
+  {
+    "file": "基础部分截图/01_账号主页/02_小红书主页.png",
+    "source": "/Users/zhaowenyu/流量操盘手/sites/dashu-content-plan-20261209/dist/assets/rednote-profile.png",
+    "kind": "已提供的平台主页原始截图；账号现状不等于本人涨粉",
+    "sha256": "26a19e31cfdcb4e24cfdce85bf47d9a4203f375c2d9eaee5cd97373449f85ce9"
+  },
+  {
+    "file": "基础部分截图/01_账号主页/03_视频号主页.png",
+    "source": "/Users/zhaowenyu/流量操盘手/sites/dashu-content-plan-20261209/dist/assets/channels-profile.png",
+    "kind": "已提供的平台主页原始截图；账号现状不等于本人涨粉",
+    "sha256": "19add3663cb45c841f29171ed6f14f63fcfd643ee247f86a46ebc935f42876d5"
+  },
+  {
+    "file": "基础部分截图/02_受众画像/01_画像对应账号.png",
+    "source": "/Users/zhaowenyu/流量操盘手/sites/dashu-content-plan-20261209/dist/assets/audience-step2/account-audience-source.png",
+    "kind": "既有画像原始截图；保留来源",
+    "sha256": "28031144f59f71cbae8bf52216bec8c1eee9a2dac0d3cc967f7bcd0b35e9dd1e"
+  },
+  {
+    "file": "基础部分截图/02_受众画像/02_地域分布.png",
+    "source": "/Users/zhaowenyu/流量操盘手/sites/dashu-content-plan-20261209/dist/assets/audience-step2/audience-province-source.png",
+    "kind": "既有画像原始截图；保留来源",
+    "sha256": "2b2012d9a9d1a73800a4543cd923494470dac42ba7a9be45d2971599ed490fd0"
+  },
+  {
+    "file": "基础部分截图/02_受众画像/03_年龄性别.png",
+    "source": "/Users/zhaowenyu/流量操盘手/sites/dashu-content-plan-20261209/dist/assets/audience-step2/audience-age-gender-source.png",
+    "kind": "既有画像原始截图；保留来源",
+    "sha256": "373346fb5f673e964fe847847cf06336e056904d204998f3406dc243274d5394"
+  },
+  {
+    "file": "基础部分截图/03_竞品分析/01_竞品账号表_21账号.png",
+    "source": "/Users/zhaowenyu/流量操盘手/output/大树-合并作品集-20261209/逐图制作-图3/正式截图/竞品账号分析-21账号.png",
+    "kind": "既有表格截图；视频表仅首屏，并非220行全部可见",
+    "sha256": "5bc58b4aeecd10ab031fdfb19d7815121e58c8190fb621a3195d1c71b6037fdf"
+  },
+  {
+    "file": "基础部分截图/03_竞品分析/02_标杆视频表_220条_首屏.png",
+    "source": "/Users/zhaowenyu/流量操盘手/output/大树-合并作品集-20261209/逐图制作-图3/正式截图/标杆视频数据-220条.png",
+    "kind": "既有表格截图；视频表仅首屏，并非220行全部可见",
+    "sha256": "6d8d187eeade258ec1160d75e040fc7adfdfe2e8c53723d15b75c8237ede7fc3"
+  },
+  {
+    "file": "基础部分截图/03_竞品分析/00_同行对照_原作品集.png",
+    "source": "/Users/zhaowenyu/流量操盘手/output/大树-合并作品集-20261209/大树-两年IP编导作品集与竞品对照.html",
+    "kind": "既有作品集原页面截图",
+    "sha256": "160e40c8c67f6b522210abe1886dce18811cbbc3ace7db484df380b42fe5394c"
+  },
+  {
+    "file": "基础部分截图/04_自己3条爆款拆解/01_壹锭银_完整拆解.png",
+    "source": "/Users/zhaowenyu/流量操盘手/output/大树-合并作品集-20261209/大树-两年IP编导作品集与竞品对照.html#case-7446728295858703656",
+    "kind": "既有作品拆解页面截图；隐藏导航，原片封面静态展示，补充账号及取数日期；非后台截图",
+    "sha256": "3f45505a0480e52e94c8b335bb4f1d856dab3991b716880957e41aa63d5212ce"
+  },
+  {
+    "file": "基础部分截图/04_自己3条爆款拆解/02_工夫茶大师课堂_完整拆解.png",
+    "source": "/Users/zhaowenyu/流量操盘手/output/大树-合并作品集-20261209/大树-两年IP编导作品集与竞品对照.html#case-7555436133053156623",
+    "kind": "既有作品拆解页面截图；隐藏导航，原片封面静态展示，补充账号及取数日期；非后台截图",
+    "sha256": "fc6f9407ea6ff9f1f69961ba366fdbc300749f911861d51752a54f1af765ad2e"
+  },
+  {
+    "file": "基础部分截图/04_自己3条爆款拆解/03_香玉堂专场_完整拆解.png",
+    "source": "/Users/zhaowenyu/流量操盘手/output/大树-合并作品集-20261209/大树-两年IP编导作品集与竞品对照.html#case-7483473782372322594",
+    "kind": "既有作品拆解页面截图；隐藏导航，原片封面静态展示，补充账号及取数日期；非后台截图",
+    "sha256": "4e1d323761c612e2678bbcfdae44f61b58eea4ba8027aa3f68a6586f4db95f81"
+  },
+  {
+    "file": "基础部分截图/03_竞品分析/03_达观说器_四维拆解.png",
+    "source": "竞品分析拆解报告_完整整理版.html#account-0",
+    "kind": "既有研究资料整理页截图，非经营后台",
+    "sha256": "9f2d624c24e6dcf744e633d5995530055453e42fa8652661b42e522723c25320"
+  },
+  {
+    "file": "基础部分截图/03_竞品分析/04_八即是美_四维拆解.png",
+    "source": "竞品分析拆解报告_完整整理版.html#account-1",
+    "kind": "既有研究资料整理页截图，非经营后台",
+    "sha256": "68133b9ad9649f41e11166a32efce195c3dce1521029d49e5b3386628aded2e1"
+  },
+  {
+    "file": "基础部分截图/03_竞品分析/05_云人访·茶文化_四维拆解.png",
+    "source": "竞品分析拆解报告_完整整理版.html#account-2",
+    "kind": "既有研究资料整理页截图，非经营后台",
+    "sha256": "e2ea5ef830a2a574c305a5570e85cab34791eafd9ae882792c64181138825e5c"
+  },
+  {
+    "file": "基础部分截图/03_竞品分析/06_观夏 tosummer_四维拆解.png",
+    "source": "竞品分析拆解报告_完整整理版.html#account-3",
+    "kind": "既有研究资料整理页截图，非经营后台",
+    "sha256": "95d967368975a90e361b53c13e9fe7466e48a8b623b61037873396b4f15bfebd"
+  },
+  {
+    "file": "基础部分截图/03_竞品分析/07_章小蕙 玫瑰是玫瑰_四维拆解.png",
+    "source": "竞品分析拆解报告_完整整理版.html#account-4",
+    "kind": "既有研究资料整理页截图，非经营后台",
+    "sha256": "30540474f121141cee54cba87ab85f1492c2076bacb4316dc3ac3808c7748863"
+  },
+  {
+    "file": "基础部分截图/03_竞品分析/08_野瓢_四维拆解.png",
+    "source": "竞品分析拆解报告_完整整理版.html#account-5",
+    "kind": "既有研究资料整理页截图，非经营后台",
+    "sha256": "2e7e28c287ca793d19e106d2697687f0eb6590d89806ac6982c82d92d549ffd7"
+  },
+  {
+    "file": "基础部分截图/03_竞品分析/09_肥龙茶事_四维拆解.png",
+    "source": "竞品分析拆解报告_完整整理版.html#account-6",
+    "kind": "既有研究资料整理页截图，非经营后台",
+    "sha256": "5f3ebf656fb5152eab0e900d8ed075845da6cc1d54b69497783291f622c567ba"
+  },
+  {
+    "file": "基础部分截图/03_竞品分析/10_嚴茶_四维拆解.png",
+    "source": "竞品分析拆解报告_完整整理版.html#account-7",
+    "kind": "既有研究资料整理页截图，非经营后台",
+    "sha256": "6b449fb71cf2771457d29e45d0275e400f4765549dc2f5639a3a41808c105951"
+  },
+  {
+    "file": "基础部分截图/03_竞品分析/11_清言不绝_四维拆解.png",
+    "source": "竞品分析拆解报告_完整整理版.html#account-8",
+    "kind": "既有研究资料整理页截图，非经营后台",
+    "sha256": "1307e2b3b54a348f135aa7800e2dda0165d33f967f53925aa7799e12bf418dd3"
+  },
+  {
+    "file": "基础部分截图/03_竞品分析/12_一步·知窑_四维拆解.png",
+    "source": "竞品分析拆解报告_完整整理版.html#account-9",
+    "kind": "既有研究资料整理页截图，非经营后台",
+    "sha256": "e7dcfa8995eebf42fc480e3744b42fe8fe56a579cf96e93d6cb2417005037826"
+  },
+  {
+    "file": "基础部分截图/03_竞品分析/13_小陈茶事_四维拆解.png",
+    "source": "竞品分析拆解报告_完整整理版.html#account-10",
+    "kind": "既有研究资料整理页截图，非经营后台",
+    "sha256": "8dfffd83536ce80ba3eaecc615f0d524f56c43bd3c50aaf6f06f6acf0eee5b25"
+  },
+  {
+    "file": "基础部分截图/03_竞品分析/14_林林语茶_四维拆解.png",
+    "source": "竞品分析拆解报告_完整整理版.html#account-11",
+    "kind": "既有研究资料整理页截图，非经营后台",
+    "sha256": "61273eccf7cbf03446cd356f036f0e8d4e59a83baa512f8438f6149d1b234924"
+  },
+  {
+    "file": "基础部分截图/03_竞品分析/15_闻献DOCUMENTS_四维拆解.png",
+    "source": "竞品分析拆解报告_完整整理版.html#account-12",
+    "kind": "既有研究资料整理页截图，非经营后台",
+    "sha256": "aa5ad4b62f6ca7ee73eb675644b35e230367ddf086a6029b02031be4d47d6692"
+  },
+  {
+    "file": "基础部分截图/03_竞品分析/16_一条_四维拆解.png",
+    "source": "竞品分析拆解报告_完整整理版.html#account-13",
+    "kind": "既有研究资料整理页截图，非经营后台",
+    "sha256": "28fa25bd2561f27d17a898be1915c47e0a5b9911708f7e756a4537be6abbb6f6"
+  },
+  {
+    "file": "基础部分截图/03_竞品分析/17_董洁的董生活_四维拆解.png",
+    "source": "竞品分析拆解报告_完整整理版.html#account-14",
+    "kind": "既有研究资料整理页截图，非经营后台",
+    "sha256": "d34134ccdd14500945de55f54a3b037ea1d5dcb6fbafc29b6870eb03f456ac2e"
+  },
+  {
+    "file": "基础部分截图/03_竞品分析/18_茶人长秋_四维拆解.png",
+    "source": "竞品分析拆解报告_完整整理版.html#account-15",
+    "kind": "既有研究资料整理页截图，非经营后台",
+    "sha256": "97fb243c1a35544280a99f903f12ed50e0cfae9ee43323ca331c03f3e40ec31d"
+  },
+  {
+    "file": "基础部分截图/03_竞品分析/19_三不茶业_四维拆解.png",
+    "source": "竞品分析拆解报告_完整整理版.html#account-16",
+    "kind": "既有研究资料整理页截图，非经营后台",
+    "sha256": "53749d724ccfc10cc4a1688c509a2da627e41f5a5b2e394c9525790d19467971"
+  },
+  {
+    "file": "基础部分截图/03_竞品分析/20_程健茶厂_四维拆解.png",
+    "source": "竞品分析拆解报告_完整整理版.html#account-17",
+    "kind": "既有研究资料整理页截图，非经营后台",
+    "sha256": "0fa3fd01a35035e5937900946e957d9cf2ea045fec3fca9585d009dc0cd2df4f"
+  },
+  {
+    "file": "基础部分截图/03_竞品分析/21_小雪茶集_四维拆解.png",
+    "source": "竞品分析拆解报告_完整整理版.html#account-18",
+    "kind": "既有研究资料整理页截图，非经营后台",
+    "sha256": "b99e50aba05ed8a5052a3283f657626d0cfe81e3a499168c1ca4f05343a7af5f"
+  },
+  {
+    "file": "基础部分截图/03_竞品分析/22_小茶婆婆_四维拆解.png",
+    "source": "竞品分析拆解报告_完整整理版.html#account-19",
+    "kind": "既有研究资料整理页截图，非经营后台",
+    "sha256": "bb3136967d62db9cadfda2867b96730bd5c0efcdbee6ddda91b0e6a003933f72"
+  },
+  {
+    "file": "基础部分截图/03_竞品分析/23_三界官方旗舰店_四维拆解.png",
+    "source": "竞品分析拆解报告_完整整理版.html#account-20",
+    "kind": "既有研究资料整理页截图，非经营后台",
+    "sha256": "61d6affaa497adfe2183ed670e9e7e26af29d1b84898298a4bb8e9c464a5dc2e"
+  }
+]
