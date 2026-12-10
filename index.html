@@ -26,6 +26,16 @@
   .ai-demo-links{display:flex;flex-wrap:wrap;gap:8px 18px}
   .ai-audio{display:block;width:min(100%,360px);margin-top:10px}
   @media print{.ai-demo,.ai-audio{display:none}}
+
+  .identity-heading{display:flex;flex-direction:column}
+  .resume-portrait{display:block;width:132px;height:auto;border:1px solid var(--line);border-radius:6px}
+  .identity-heading .role{margin-bottom:16px}
+  @media screen and (max-width:760px){
+    .identity-heading{flex-direction:row;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+    .identity-heading .role{margin-bottom:0}
+    .resume-portrait{width:88px;flex-shrink:0}
+  }
+  @media print{.resume-portrait{width:27mm}}
 </style>
 </head>
 <body>
@@ -33,7 +43,10 @@
   <div class="toolbar"><p>赵宇凡｜杭州IP编导</p><div class="downloads"><a href="materials/基础截图目录.html">查看33张截图</a><a href="assets/赵宇凡_IP编导_初版简历.pdf?v=20261210-6" target="_blank" rel="noopener">查看PDF</a><a href="assets/赵宇凡_IP编导_初版简历.docx?v=20261210-6" download>下载Word</a></div></div>
   <article class="resume" aria-label="赵宇凡杭州IP编导简历">
     <header class="identity">
-      <h1>赵宇凡</h1><p class="role">IP编导</p>
+      <div class="identity-heading">
+        <div><h1>赵宇凡</h1><p class="role">IP编导</p></div>
+        <img class="resume-portrait" src="assets/resume-portrait.jpg" width="448" height="560" alt="赵宇凡的简历照片">
+      </div>
       <dl><div><dt>意向城市</dt><dd>杭州</dd></div><div><dt>电话 / 微信同号</dt><dd><a href="tel:15061716556">15061716556</a></dd></div></dl>
       <a class="portfolio" href="portfolio/portfolio.html" target="_blank" rel="noopener">查看完整作品集</a>
       <a class="account-link" href="https://www.douyin.com/user/MS4wLjABAAAAJZAmSjvHWmtFcxr1WPHeIw-nenl_IAYhOBmTgoJG4CU" target="_blank" rel="noopener">查看抖音账号主页</a><div class="platforms"><h2>内容平台</h2><p>抖音、小红书、视频号</p></div>
