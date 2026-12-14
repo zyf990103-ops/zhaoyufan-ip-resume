@@ -1,0 +1,11 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>赵宇凡 · 编导作品</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#f2f7f6;color:#183638;font:16px/1.6 system-ui}main{max-width:820px;margin:auto;padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}video{background:#101918;width:100%;height:min(82vh,660px);border-radius:14px}a{color:#006c65}nav a{display:block;text-decoration:none;padding:12px;border-bottom:1px solid #cededa}a.active{background:#006c65;color:white;border-radius:8px}small{float:right}h1{font-size:24px;margin:8px 0}p{font-size:14px}@media(max-width:620px){main{display:block;padding:14px}video{height:52vh}nav a{padding:8px}}</style>
+<main><video controls playsinline webkit-playsinline preload=metadata></video><section>赵宇凡　/　短视频编导<h1></h1><nav></nav><p>点击画面播放。若无法播放，请用系统浏览器打开，或试试 <a id=alt>备用视频链接</a>。</p></section></main>
+<script>
+const works=[['壹锭银，一定赢','54 秒','7446728295858703656'],['工夫茶大师课堂','123 秒','7555436133053156623'],['大树生日快乐','49 秒','7588551796524617961'],['香玉堂专场','47 秒','7483473782372322594'],['香玉堂 · 无声演示','17 秒','xiangyutang-skill-demo']];
+const i=Number(new URLSearchParams(location.search).get('v'))-1,j=works[i]?i:0,id=works[j][2]+'.mp4',v=document.querySelector('video');
+v.src=(j===4?'../assets/ai-demos/':'../portfolio/assets/videos/')+id;
+document.querySelector('#alt').href=(j===4?'https://dashu-content-plan-20261209.realblimp2.chatgpt.site/assets/director/':'https://dashu-ip-portfolio-20261209.realblimp2.chatgpt.site/assets/videos/')+id;
+document.querySelector('h1').textContent=works[j][0];
+works.forEach(([name,time],k)=>{let a=document.createElement('a');a.href='?v='+(k+1);a.innerHTML='<small>'+time+'</small>'+name;if(k===j)a.className='active';document.querySelector('nav').append(a)})
+</script></html>
